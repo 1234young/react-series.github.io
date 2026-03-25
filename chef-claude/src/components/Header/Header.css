@@ -1,0 +1,10 @@
+header { display: flex; justify-content: center; align-items: center; gap: 11px; height: 80px; background-color: white;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); padding: 20px; position: relative; z-index: 1;}
+
+
+header img { width: 40px;}
+header h1 { font-size: 2rem; color: #333333;  font-weight: 400;}
+
+.content{ display: flex; flex-direction: column; align-items: center; justify-content: center}
+.content h2{ color: #333333; font-size: 2rem; margin-top: 2rem; font-weight: 600;}
+.content p{ color: #333333; font-size: 1.5rem; margin-top: 0; font-weight: 400;}
